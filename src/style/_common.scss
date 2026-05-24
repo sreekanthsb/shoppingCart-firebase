@@ -1,0 +1,168 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  word-break: break-word;
+  scroll-behavior: smooth;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  margin: 0;
+  background-color: #ffffff33;
+  background-size: cover;
+  font-weight: 400;
+}
+
+a {
+  text-decoration: none !important;
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s;
+  color: inherit;
+}
+
+a:hover {
+  color: inherit;
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: normal;
+  padding: 0;
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+input {
+  font-family: var(--font-family);
+}
+textarea {
+  font-family: var(--font-family);
+}
+// width
+.w-100 {
+  width: 100% !important;
+}
+// width
+
+.line-height-normal {
+  line-height: initial !important;
+}
+
+.text-center {
+  text-align: center;
+}
+.text-left {
+  text-align: left;
+}
+.text-right {
+  text-align: right;
+}
+
+// flex styles
+.flex-none {
+  flex: none;
+}
+.d-flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.d-flex {
+  display: flex;
+}
+.align-center {
+  align-items: center;
+}
+.align-start {
+  align-items: flex-start;
+}
+.align-end {
+  align-items: flex-end;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-start {
+  justify-content: flex-start;
+}
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+// flex styles
+
+// display styles
+.d-none {
+  display: none !important;
+}
+.d-block {
+  display: block;
+}
+
+.d-desktop-none {
+  @media screen and (min-width: 1025px) {
+    display: none !important;
+  }
+}
+.d-mob-none {
+  @media screen and (max-width: 1024px) {
+    display: none !important;
+  }
+}
+.d-mob-block {
+  @media screen and (max-width: 1024px) {
+    display: block !important;
+  }
+}
+// display styles
+
+
+.list-unstyled {
+  list-style: none;
+}
+
+hr {
+  width: 100%;
+  background: #eaeaea;
+  margin: 0;
+  height: 1px;
+  border: none;
+}
+
+.img-fluid {
+  max-width: 100%;
+}
+button {
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-family: var(--font-family);
+}

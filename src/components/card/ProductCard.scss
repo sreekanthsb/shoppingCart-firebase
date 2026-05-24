@@ -1,0 +1,124 @@
+.ProductCard {
+  padding: 20px;
+  border: 1px solid #e9e9f2;
+  border-radius: 8px;
+
+  .ProductCard-header {
+    position: relative;
+    img {
+      width: 100%;
+      height: auto;
+      border-radius:4px;
+    }
+    .product-action {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      .btn {
+        padding: 0px;
+        background: transparent;
+        &.active {
+          border: none;
+          svg {
+            path {
+              fill: #be0202;
+            }
+          }
+        }
+        svg {
+          path {
+            fill: transparent;
+            stroke: #be0202;
+            transition: fill 0.3s ease, stroke 0.3s ease;
+          }
+        }
+        &:hover {
+          svg {
+            path {
+              fill: #be0202;
+            }
+          }
+        }
+        &:hover,
+        &:focus,
+        &:focus-within,
+        &:focus-visible {
+          border: none;
+          outline: none;
+        }
+      }
+    }
+  }
+  .ProductCard-body {
+    margin-top: 15px;
+
+    .ProductCard-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .ProductCard-price {
+      font-size: 16px;
+      font-weight: 500;
+      color: #4a90e2;
+    }
+    .variation-swatches {
+      display: flex;
+      gap: 5px;
+      margin-top: 10px;
+
+      .btn {
+        width: 40px;
+        height: 40px;
+        border: 1px solid #ccc;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        padding: 10px 6px;
+
+        &:hover {
+          border-color: #4a90e2;
+          box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+        }
+      }
+    }
+    .variation-color {
+      display: flex;
+      gap: 5px;
+      margin-top: 10px;
+
+      .btn {
+        width: 40px;
+        height: 40px;
+        border: 1px solid #ccc;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        padding: 10px 6px;
+        border-radius: 100%;
+
+        &:hover {
+          border-color: #4a90e2;
+          box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+        }
+      }
+    }
+    .add-to-cart-btn {
+      margin-top: 15px;
+      width: 100%;
+      padding: 10px 0;
+      background-color: #4a90e2;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+
+      &:hover {
+        background-color: #357ab8;
+      }
+    }
+  }
+}
